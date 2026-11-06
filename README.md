@@ -20,16 +20,16 @@ I'm a master's student in Prof. Heung-No Lee's INFONET Lab at GIST in Gwangju, S
 - **Hyperspectral imaging** &mdash; face anti-spoofing and identity recognition
 
 ## Selected research
-
+<!---
 ### IP-MoE: spatial token–patch interactions with dense expert weighting
-*First author&middot;under review* <!-- · [paper](ARXIV_URL) · [code](REPO_URL) -->
+*First author&middot;under review*
 
 A vision&ndash;language connector in which bilinear token–patch interactions weight a dense mixture of six spatial experts and condition the language model.
 
 - **Setup:** frozen CLIP vision encoder + Llama-3.2-3B-Instruct; two-stage distributed training on LLaVA-NeXT data (LoRA, BF16, 6× A100)
 - **Evaluation:** seven multimodal benchmarks, plus routing-entropy and per-subtask analysis of what the routing learns
-<!-- - **Result:** your headline number vs. baseline, e.g. "+X.X average over an MLP-projector connector" -->
-
+--->
+  
 ### [cnn-moe-fas](https://github.com/ClementKim/cnn-moe-fas): hyperspectral face anti-spoofing with sparse MoE
 *First author · KICS Winter Conference 2026*
 
@@ -42,11 +42,11 @@ Extends bilinear interaction learning to dense prediction: per-pixel material se
 <!-- Add a result, e.g. mIoU or pixel accuracy vs. a single-encoder baseline -->
 
 ## Publications
-
+<--
 **Under review**
 
-- **J. Kim**, Y. Choi, M. Song, S. Kim, S. Lee, H.-N. Lee. *IP-MoE: Studying spatial token&mdash;patch interactions and dense expert weighting.*
-- S. Lee, **J. Kim**, M. Song, S. Kim, H.-N. Lee. *Beyond answer preservation: Scientific evidence minimization for private LLM reasoning.*
+- **J. Kim**, Y. Choi, M. Song, S. Kim, S. Lee, H.-N. Lee. *IP-MoE: Studying spatial token&mdash;patch interactions and dense expert weighting.* 
+- S. Lee, **J. Kim**, M. Song, S. Kim, H.-N. Lee. *Beyond answer preservation: Scientific evidence minimization for private LLM reasoning.* -->
 
 **Conference and workshop papers**
 
