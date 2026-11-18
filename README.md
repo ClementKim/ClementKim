@@ -42,7 +42,7 @@ Extends bilinear interaction learning to dense prediction: per-pixel material se
 <!-- Add a result, e.g. mIoU or pixel accuracy vs. a single-encoder baseline -->
 
 ## Publications
-<--
+
 **Under review**
 
 - **J. Kim**, Y. Choi, M. Song, S. Kim, S. Lee, H.-N. Lee. *IP-MoE: Studying spatial token&mdash;patch interactions and dense expert weighting.* 
